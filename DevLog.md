@@ -2,8 +2,8 @@
 Deze app zal sport met wiskunde laten combineren voor gebruik op scholen tijdens bijvoorbeeld sportdagen.
 Het idee is om verschillende groepen te maken die wiskundige sommen moeten oplossen tijdens het sporten. Hierbij krijgen groepen punten die moeten worden bijgehouden.
 
-## **Week 1:**
-Voor de eerste week gaan we als team aan de slag met criteria opstellen voor de app en een begin maken aan het ontwerp.
+## **Week 0:**
+Als voorbereiding gaan we als team aan de slag met criteria opstellen voor de app en een begin maken aan het ontwerp.
 De eerst gestelde eisen zijn als volgt:
 - De app moet kunnen runnen op tablets en mobiele telefoons
 - De app zal web-based zijn
